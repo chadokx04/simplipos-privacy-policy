@@ -1,0 +1,1 @@
+# simplipos-privacy-policy
